@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programa | UPG FIME UNAC</title>
+  <meta name="description" content="Landing de programa academico de la Unidad de Posgrado FIME UNAC.">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body data-root="../../" data-page="programas">
+  <div data-component="header"></div>
+  <main class="page-main">
+    <section class="page-hero" style="--page-image: url('../../assets/img/curso1.jpg')">
+      <div class="container">
+        <p class="eyebrow">Programa academico</p>
+        <h1 data-program-title>Programa de posgrado</h1>
+        <p data-program-summary>Informacion del programa seleccionado.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container content-split">
+        <article data-program-detail></article>
+        <aside class="sticky-panel">
+          <form class="lead-form" data-lead-form>
+            <h3>Solicita mas informacion</h3>
+            <p>Recibe orientacion adicional sobre el programa.</p>
+            <div class="field"><label>Nombres</label><input name="nombres" required></div>
+            <div class="field"><label>Apellidos</label><input name="apellidos" required></div>
+            <div class="field"><label>Tipo de documento</label><select name="documento" required><option value="">Seleccionar</option><option>DNI</option><option>CE</option><option>Pasaporte</option></select></div>
+            <div class="field"><label>Numero de documento</label><input name="numero" required></div>
+            <div class="field"><label>Celular</label><input name="celular" required></div>
+            <div class="field"><label>Correo electronico</label><input name="email" type="email" required></div>
+            <div class="field"><label>Grado academico</label><input name="grado" required></div>
+            <label class="check"><input type="checkbox" required><span>Autorizo el uso de mis datos personales para recibir informacion academica.</span></label>
+            <button class="btn btn-dark" type="submit">Solicito mas informacion</button>
+            <p data-form-message></p>
+          </form>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div data-component="footer"></div>
+  <div data-modal class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head"><h3>Solicita informacion</h3><button class="modal-close" type="button" data-close-modal>x</button></div>
+      <div class="modal-body"><form class="lead-form" data-lead-form><div class="field"><label>Nombres</label><input required></div><div class="field"><label>Correo</label><input type="email" required></div><button class="btn btn-dark" type="submit">Enviar solicitud</button><p data-form-message></p></form></div>
+    </div>
+  </div>
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>
