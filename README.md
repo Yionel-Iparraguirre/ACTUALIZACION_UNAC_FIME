@@ -1,23 +1,17 @@
-# UPG FIME UNAC - Proyecto mejorado
+# Actualización Portal Web — FIME UNAC
 
-## Estructura
+Proyecto de actualización y mejora visual e interactiva para el portal institucional de la **Facultad de Ingeniería Mecánica y de Energía (FIME – UNAC)**.
 
-- `index.html`: ventana principal con hero, carrusel, programas, sobre nosotros y cronograma base.
-- `assets/css/site.css`: estilos globales, layout, componentes, responsive y formularios.
-- `assets/js/site.js`: navegacion reutilizable, footer, carrusel, acordeones, tabs, modales y formularios demo.
-- `assets/img`: imagenes reutilizadas del proyecto original.
-- `pages/upg`: informacion institucional de la UPG FIME.
-- `pages/programas`: lista de programas y landing dinamica por programa.
-- `pages/admision`: admision, journey, normativa, financiamiento y FAQ.
-- `pages/flujo-admision.html`, `pages/matricula.html`, `pages/contacto.html`: ventanas funcionales adicionales.
+## Stack Tecnológico
 
-## Como probar
+- **HTML5, CSS3 y JavaScript** con enfoque en diseño responsive, navegación clara y mejora de experiencia de usuario para estudiantes y docentes.
 
-Abre `index.html` directamente o levanta un servidor estatico:
+## Ejecución local
 
 ```bash
-python -m http.server 5500
+npx serve .
 ```
 
-Luego visita `http://localhost:5500`
+## Autor
 
+**Jerik Yionel Iparraguirre Ferré** — [GitHub](https://github.com/Yionel-Iparraguirre) · [LinkedIn](https://www.linkedin.com/in/jerik-yionel-iparraguirre-ferr%C3%A9-b60b6830b/)
